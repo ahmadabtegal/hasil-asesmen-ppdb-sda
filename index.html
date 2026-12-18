@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#252477">
+  <title>Hasil Asesmen PPDB | SD Aisyiyah Slawi</title>
+  <style>
+    :root{--navy:#242477;--blue:#3157a4;--ink:#20233b;--muted:#697087;--line:#e6e7ef;--bg:#f5f6fb;--white:#fff;--green:#137a50;--red:#b42318}
+    *{box-sizing:border-box}body{margin:0;background:var(--bg);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);line-height:1.55}
+    .top{background:linear-gradient(130deg,#252477,#3c3b9a);color:#fff;padding:26px 18px 58px}.top-inner,.wrap{max-width:960px;margin:auto}.brand{display:flex;align-items:center;gap:14px}.brand img{width:min(310px,70vw);height:auto;object-fit:contain;background:#fff;border-radius:9px;padding:5px}.eyebrow{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#e1e2ff}.top h1{font-size:clamp(24px,4vw,34px);line-height:1.2;margin:20px 0 8px}.top p{margin:0;color:#ececff;max-width:650px;font-size:14px}
+    .wrap{padding:0 16px 42px;margin-top:-32px}.panel,.result-card{background:var(--white);border:1px solid var(--line);border-radius:18px;box-shadow:0 8px 30px #20204b0b}.search{padding:22px}.search h2{font-size:18px;margin:0 0 4px}.muted{color:var(--muted);font-size:13px}.field{display:flex;gap:10px;margin-top:16px}.lookup-fields{flex-wrap:wrap}.lookup-fields input{flex:1 1 230px}.field input{min-width:0;flex:1;border:1px solid #cbd0df;border-radius:11px;padding:13px 14px;font:inherit;font-size:15px;outline:none}.field input:focus{border-color:var(--blue);box-shadow:0 0 0 3px #3157a418}.btn{border:0;border-radius:11px;background:var(--blue);color:#fff;padding:0 20px;font-weight:700;font-size:14px;cursor:pointer;min-height:48px}.btn:disabled{opacity:.6;cursor:wait}.notice{margin-top:12px;padding:10px 12px;background:#fff8e7;border:1px solid #f4dfad;border-radius:10px;color:#76520b;font-size:12px}
+    #message{margin-top:12px;font-size:13px;color:var(--muted)}#message.error{color:var(--red)}#choices{display:none;margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:12px;background:#fafbff}#choices h3{font-size:14px;margin:0 0 8px}.choice{display:flex;width:100%;text-align:left;align-items:center;justify-content:space-between;gap:12px;border:1px solid var(--line);border-radius:10px;background:#fff;padding:11px 12px;margin-top:8px;cursor:pointer;color:var(--ink)}.choice:hover{border-color:#8588d5;background:#f8f8ff}.choice strong{display:block;font-size:13px}.choice small{display:block;color:var(--muted);font-size:11px;margin-top:2px}.choice .arrow{color:var(--blue);font-size:18px}
+    #results{display:none;margin-top:18px}.result-card{padding:22px;margin-bottom:14px;box-shadow:none}.student-head{display:flex;justify-content:space-between;gap:16px;align-items:flex-start}.student-head h2{font-size:23px;margin:0 0 3px}.chip{display:inline-flex;padding:6px 11px;border-radius:999px;background:#e7f5ee;color:var(--green);font-size:12px;font-weight:700;white-space:nowrap}.score-hero{margin-top:18px;padding:18px;border-radius:15px;background:linear-gradient(120deg,#f0f0ff,#f7f8ff);display:flex;align-items:center;justify-content:space-between;gap:16px}.score-num{font-size:36px;font-weight:800;color:var(--navy);line-height:1}.score-caption{font-size:12px;color:var(--muted);margin-top:5px}.section-title{font-size:16px;margin:0 0 14px}.area{border-top:1px solid var(--line);padding-top:17px;margin-top:17px}.area:first-of-type{border-top:0;padding-top:0;margin-top:0}.area-head{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-bottom:12px}.area-head h3{font-size:15px;margin:0}.area-score{font-size:14px;font-weight:800;color:var(--navy)}.metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.metric{border:1px solid var(--line);border-radius:11px;padding:11px 12px}.metric .label{font-size:12px;color:var(--muted)}.metric .value{font-size:17px;font-weight:750;margin-top:2px}.description{font-size:13px;color:#334155;background:#f8f9fc;border-radius:10px;padding:12px;margin:12px 0 0;white-space:pre-line}.actions{display:flex;justify-content:flex-end;gap:10px;margin:14px 0 22px}.btn-secondary{background:#fff;color:var(--navy);border:1px solid #cbd0df}.footer{text-align:center;color:#8290a3;font-size:11px;padding:10px 0 24px}.print-brand{display:none}
+    @media(max-width:560px){.field{flex-direction:column}.lookup-fields input{width:100%}.btn{width:100%}.student-head{display:block}.chip{margin-top:10px}.score-hero{align-items:flex-start}.metrics{grid-template-columns:1fr 1fr}.search,.result-card{padding:17px}.brand img{width:min(270px,80vw)}}
+    @media print{body{background:#fff}.top{display:none}.wrap{margin:0 auto;padding:0 8mm;max-width:none}.search,.actions,.footer,.notice,#choices{display:none!important}#results{display:block!important}.print-brand{display:flex;align-items:center;justify-content:center;border-bottom:2px solid #252477;padding:0 0 12px;margin:0 0 16px}.print-brand img{width:270px;height:auto}.result-card{box-shadow:none;break-inside:avoid;padding:14px;border-color:#d9dce7}.score-hero{background:#f1f2fa!important;print-color-adjust:exact}.description{print-color-adjust:exact}.student-head h2{font-size:20px}}
+  </style>
+</head>
+<body>
+<header class="top"><div class="top-inner"><div class="brand"><img src="./logo-sda.webp" alt="Logo SD Aisyiyah Slawi"></div><h1>Hasil Asesmen Peserta Didik</h1><p>Informasi hasil asesmen perkembangan peserta didik SD Aisyiyah Slawi.</p></div></header>
+<main class="wrap">
+  <section class="panel search">
+    <h2>Cari hasil asesmen</h2><div class="muted">Masukkan nama lengkap dan nomor pendaftaran yang diberikan oleh panitia kepada wali murid.</div>
+    <form id="lookupForm" class="field lookup-fields"><input id="studentName" type="text" maxlength="120" autocomplete="name" placeholder="Nama lengkap peserta didik" required><input id="registrationNo" type="text" maxlength="40" autocomplete="off" placeholder="Nomor pendaftaran (contoh: 2026-001)" required><button class="btn" id="lookupBtn" type="submit">Lihat Hasil</button></form>
+    <div class="notice">Pastikan nama lengkap dan nomor pendaftaran sesuai dengan informasi yang diberikan panitia. Hasil hanya ditampilkan jika kedua data cocok.</div>
+    <div id="message" role="status" aria-live="polite"></div>
+    
+  </section>
+  <section id="results" aria-live="polite">
+    <div class="print-brand"><img src="./logo-sda.webp" alt="SD Aisyiyah Slawi"></div>
+    <div class="result-card"><div class="student-head"><div><div class="eyebrow" style="color:#697087">Hasil asesmen peserta didik</div><h2 id="outName"></h2><div class="muted">Nomor Pendaftaran: <strong id="outRegistration"></strong></div><div class="muted">Rekapitulasi tiga bidang asesmen</div></div><span id="category" class="chip"></span></div><div class="score-hero"><div><div class="muted">Indeks Kesiapan Total</div><div class="score-caption">Skala 0–100</div></div><div style="text-align:right"><div class="score-num" id="totalScore">—</div><div class="score-caption">Nilai akhir</div></div></div></div>
+    <div class="result-card"><h3 class="section-title">Rincian hasil setiap bidang</h3><div id="areas"></div><section class="area"><h3>Kesimpulan hasil asesmen</h3><p id="overallDescription" class="description"></p></section></div>
+    <div class="actions"><button class="btn btn-secondary" type="button" onclick="window.print()">Cetak / Simpan PDF</button></div>
+  </section>
+  <div class="footer">SD Aisyiyah Slawi · Dashboard Informasi Hasil Asesmen PPDB</div>
+</main>
+<script>
+const APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbyIwJ0RV8IG7azJbqaEdGiTSCme3_Qw3gy5VIdUyBumaNjC3dfNsD2laSMGSUE-XDs/exec';
+const form=document.getElementById('lookupForm');
+const nameInput=document.getElementById('studentName');
+const registrationInput=document.getElementById('registrationNo');
+const btn=document.getElementById('lookupBtn');
+const msg=document.getElementById('message');
+const results=document.getElementById('results');
+
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function metric(label,value,max){
+  return `<div class="metric"><div class="label">${esc(label)}</div><div class="value">${esc(value)} <small style="font-size:11px;color:#647087;font-weight:500">/ ${esc(max)}</small></div></div>`;
+}
+function areaBlock(a){
+  return `<section class="area"><div class="area-head"><h3>${esc(a.title)}</h3><div class="area-score">${esc(a.score)} / ${esc(a.maxScore)}</div></div><div class="metrics">${a.metrics.map(x=>metric(x.label,x.value,x.max)).join('')}</div>${a.description?`<p class="description">${esc(a.description)}</p>`:''}</section>`;
+}
+function showResult(data){
+  document.getElementById('outName').textContent=data.student.name;
+  document.getElementById('outRegistration').textContent=data.student.registrationNo;
+  document.getElementById('category').textContent=data.summary.category;
+  document.getElementById('totalScore').textContent=Number(data.summary.total).toFixed(1);
+  document.getElementById('areas').innerHTML=data.areas.map(areaBlock).join('');
+  document.getElementById('overallDescription').textContent=data.overallDescription||' ';
+  results.style.display='block';
+  msg.textContent='Hasil asesmen berhasil ditemukan.';
+  results.scrollIntoView({behavior:'smooth',block:'start'});
+}
+function jsonpLookup(name, registrationNo){
+  return new Promise((resolve,reject)=>{
+    if(!APPS_SCRIPT_URL || APPS_SCRIPT_URL.indexOf('https://script.google.com/macros/s/')!==0 || !APPS_SCRIPT_URL.endsWith('/exec')){
+      reject(new Error('URL Apps Script belum dipasang dengan benar.'));
+      return;
+    }
+    const callback='cb_'+Array.from(crypto.getRandomValues(new Uint8Array(16))).map(x=>x.toString(16).padStart(2,'0')).join('');
+    const script=document.createElement('script');
+    let finished=false;
+    const cleanup=()=>{
+      if(finished)return;
+      finished=true;
+      clearTimeout(timer);
+      delete window[callback];
+      script.remove();
+    };
+    const timer=setTimeout(()=>{
+      cleanup();
+      reject(new Error('Waktu tunggu habis. Periksa URL Apps Script atau koneksi internet.'));
+    },20000);
+    window[callback]=(data)=>{
+      cleanup();
+      resolve(data);
+    };
+    const params=new URLSearchParams({
+      action:'lookup',
+      name:name,
+      registrationNo:registrationNo,
+      callback:callback,
+      _:String(Date.now())
+    });
+    script.async=true;
+    script.referrerPolicy='no-referrer';
+    script.onerror=()=>{
+      cleanup();
+      reject(new Error('Tidak dapat menghubungi Apps Script. Periksa deployment Web App.'));
+    };
+    script.src=APPS_SCRIPT_URL+'?'+params.toString();
+    document.head.appendChild(script);
+  });
+}
+form.addEventListener('submit',async e=>{
+  e.preventDefault();
+  const name=nameInput.value.trim();
+  const registrationNo=registrationInput.value.trim();
+  if(!name||!registrationNo){
+    msg.textContent='Nama lengkap dan nomor pendaftaran wajib diisi.';
+    return;
+  }
+  btn.disabled=true;
+  btn.textContent='Memeriksa…';
+  msg.className='';
+  msg.textContent='Memeriksa kecocokan data peserta didik…';
+  results.style.display='none';
+  try{
+    const data=await jsonpLookup(name,registrationNo);
+    if(!data||!data.ok)throw new Error(data?.message||'Data tidak ditemukan. Periksa kembali nama dan nomor pendaftaran.');
+    showResult(data);
+  }catch(err){
+    msg.className='error';
+    msg.textContent=err.message||'Terjadi kesalahan.';
+  }finally{
+    btn.disabled=false;
+    btn.textContent='Lihat Hasil';
+  }
+});
+</script>
+</body></html>
